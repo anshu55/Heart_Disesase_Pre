@@ -1,0 +1,7 @@
+Model,Training Accuracy,Cross Validation Accuracy
+Logistic Regression,1.0,1.0
+Decision Tree,1.0,1.0
+Random Forest,1.0,1.0
+XGBoost,1.0,1.0
+SVM,1.0,0.998780487804878
+KNN,0.9914529914529915,0.9804728415382312
